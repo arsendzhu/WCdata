@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(npx vitest *)",
+      "Bash(python3 -c \"import openpyxl; print\\('openpyxl ok'\\)\")",
+      "Bash(python3 -c \"import xlrd; print\\('xlrd ok'\\)\")",
+      "Bash(python3 -c \"import pandas; print\\('pandas ok'\\)\")",
+      "Bash(pip3 install *)",
+      "Bash(python3)",
+      "Bash(sqlite3 '/Users/arsen/Library/Application Support/edu.csueastbay.wctracker/wctracker.db' ' *)",
+      "Bash(python3 import_data.py)"
+    ]
+  }
+}
